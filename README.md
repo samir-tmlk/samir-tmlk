@@ -28,6 +28,16 @@ My first benchmark gave it **88%**. That test was circular, so I threw it out an
 
 ---
 
+### Work for clients
+
+I also work as a freelance AI engineer. The client and the code stay private, but here is the kind of thing I build:
+
+- An app that helps a small team draft, review and schedule its content with an LLM.
+- A pipeline that generates short narrated videos with captions.
+- A way to rank candidates by comparing them head to head, instead of relying only on an average score.
+
+---
+
 ### Other questions I've worked on
 
 - **Did going back to 90 km/h cost lives on French roads?** Not proven, and [we show why](https://github.com/heloisegonon/projet-80kmh). *(team project)*
