@@ -1,29 +1,45 @@
-### Hi, I'm Samir
+### Hi, I'm Samir 👋
 
-Statistics and ML engineering student at **ENSAE Paris (Institut Polytechnique de Paris)**. I build applied AI systems, then measure whether they actually work.
+I study statistics and machine learning at **ENSAE Paris**. I build AI systems, then go looking for the ways they fail.
+
+**Looking for an Applied AI / ML Engineer internship from mid-June 2027** · [LinkedIn](https://www.linkedin.com/in/samir-tamlakoutan)
 
 ---
 
-#### [Youtube4All](https://github.com/samir-tmlk/Youtube4All): a sign language avatar for YouTube captions
+### Two signs. Can you read them?
 
-<img src="assets/youtube4all.gif" width="720" alt="A 3D avatar signing sequences generated from English captions">
+| Sign 1 | Sign 2 |
+| :---: | :---: |
+| <img src="assets/sign-1.gif" width="380" alt="A 3D avatar performs one ASL sign. The answer is below."> | <img src="assets/sign-2.gif" width="380" alt="A 3D avatar performs another ASL sign. The answer is below."> |
 
-- Research prototype: Chrome extension, LLM translation constrained to a sign lexicon, real-time 3D avatar.
-- I trained a sign recognizer to test the avatar: **65.7% top-1** over 2,301 signs, on 11 signers never seen in training.
-- It exposed the real problem: on the same 171 signs, it recognizes **68%** of human videos but only **28%** of avatar videos.
-- Not yet evaluated by Deaf signers. That is the next step, and feedback is welcome.
+<details>
+<summary><b>Show the answers, and what my model said</b></summary>
 
-#### Other work
+<br>
 
-| Project | What it shows |
-| :--- | :--- |
-| [80 km/h speed limit](https://github.com/heloisegonon/projet-80kmh) (team) | Did going back to 90 km/h cost lives? Difference-in-differences on French accident data, including why the answer is "not proven" |
-| [Shortest path under fatigue](https://github.com/samir-tmlk/Shortest-Path-With-Fatigue) (team of 2) | A* with a proven admissible heuristic: **9.1× faster** than Dijkstra at the same optimal cost |
-| [RealityLoop](https://github.com/samir-tmlk/RealityLoop) | Films a rolling ball, fits a physical model, predicts the landing point and recalibrates when wrong (tested on synthetic videos so far) |
-| [notes-to-latex](https://github.com/samir-tmlk/notes-to-latex) | Claude skill that turns course notes into LaTeX and flags every uncertain reading |
+1. **AIRPLANE.** My 250-sign model said AIRPLANE. ✅
+2. **BLUE.** The same model said MOM, with 84% confidence. ❌
 
-**In progress:** does chain-of-thought narrow or widen the gap between languages in small LLMs? 588 questions, 8 languages, paired design (ENSAE × Devoteam, team of 4).
+Do you sign? If either one looked wrong to you, [please tell me](https://github.com/samir-tmlk/Youtube4All/issues/new?title=Sign%20feedback). No Deaf signer has formally evaluated the avatar yet, and a model can't replace that.
 
-**Tools:** Python, PyTorch, Hugging Face, ONNX, FastAPI, TypeScript, SQL, C
+</details>
+
+The avatar comes from [**Youtube4All**](https://github.com/samir-tmlk/Youtube4All), my prototype that turns YouTube captions into sign language. I built it by directing AI coding agents.
+
+My first benchmark gave it **88%**. That test was circular, so I threw it out and trained a 2,301-sign recognizer on videos of real people. On the same 171 signs, it recognizes **68%** of the human videos and **28%** of the avatar's. Closing that gap is the work.
+
+---
+
+### Other questions I've worked on
+
+- **Did going back to 90 km/h cost lives on French roads?** Not proven, and [we show why](https://github.com/heloisegonon/projet-80kmh). *(team project)*
+- **What is the shortest route if you get tired on the way?** [Our A\* search](https://github.com/samir-tmlk/Shortest-Path-With-Fatigue) is 9.1× faster than Dijkstra when fatigue is high, and 7% slower when there is none. *(team of 2)*
+- **Can a simulation notice that it's wrong?** [RealityLoop](https://github.com/samir-tmlk/RealityLoop) predicts where a rolling ball will land, then recalibrates when it misses. Synthetic videos only, for now.
+- **Can an LLM typeset my course notes without making things up?** [notes-to-latex](https://github.com/samir-tmlk/notes-to-latex) flags every reading it isn't sure about.
+- **Does step-by-step reasoning help small LLMs equally in every language?** In progress: 588 questions, 8 languages. *(ENSAE × Devoteam, team of 4)*
+
+### Away from the keyboard
+
+15 years of football (team captain). 10 years of judo. Chess. I speak French, English, Spanish and a little Arabic.
 
 <sub>Avatar motion derived from PopSign ASL v1.0 (CC BY 4.0: Georgia Tech, NTID, DPAN, Google), retargeted and smoothed. Avatar: modified Meta Momentum Human Rig (Apache 2.0).</sub>
