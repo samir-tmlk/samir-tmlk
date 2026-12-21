@@ -1,8 +1,6 @@
-### Hi, I'm Samir 👋
+### Hi, I'm Samir
 
-I study statistics and machine learning at **ENSAE Paris**. I build AI systems, then go looking for the ways they fail.
-
-**Looking for an Applied AI / ML Engineer internship from mid-June 2027** · [LinkedIn](https://www.linkedin.com/in/samir-tamlakoutan)
+I study statistics and machine learning at **ENSAE Paris (Institut Polytechnique de Paris)**. I build AI systems, then go looking for the ways they fail.
 
 ---
 
