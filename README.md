@@ -32,7 +32,6 @@ My first benchmark gave it **88%**. That test was circular, so I threw it out an
 
 - **Did going back to 90 km/h cost lives on French roads?** Not proven, and [we show why](https://github.com/heloisegonon/projet-80kmh). *(team project)*
 - **What is the shortest route if you get tired on the way?** [Our A\* search](https://github.com/samir-tmlk/Shortest-Path-With-Fatigue) is 9.1× faster than Dijkstra when fatigue is high, and 7% slower when there is none. *(team of 2)*
-- **Can a simulation notice that it's wrong?** [RealityLoop](https://github.com/samir-tmlk/RealityLoop) predicts where a rolling ball will land, then recalibrates when it misses. Synthetic videos only, for now.
 - **Can an LLM typeset my course notes without making things up?** [notes-to-latex](https://github.com/samir-tmlk/notes-to-latex) flags every reading it isn't sure about.
 - **Does step-by-step reasoning help small LLMs equally in every language?** In progress: 588 questions, 8 languages. *(ENSAE × Devoteam, team of 4)*
 
