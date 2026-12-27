@@ -22,9 +22,9 @@ Do you sign? If either one looked wrong to you, [please tell me](https://github.
 
 </details>
 
-The avatar comes from [**Youtube4All**](https://github.com/samir-tmlk/Youtube4All), my prototype that turns YouTube captions into sign language. I built it by directing AI coding agents.
+The avatar comes from [**Youtube4All**](https://github.com/samir-tmlk/Youtube4All), my prototype that turns YouTube captions into sign language.
 
-My first benchmark gave it **88%**. That test was circular, so I threw it out and trained a 2,301-sign recognizer on videos of real people. On the same 171 signs, it recognizes **68%** of the human videos and **28%** of the avatar's. Closing that gap is the work.
+I trained a model on videos of real people to recognize 2,301 signs, then used it to test the avatar. I had the avatar copy 65 recordings the model wasn't trained on. The right sign was among the model's five best guesses for **92%** of them, up from **74%** with my first motion capture method. The original human videos get **97%**.
 
 ---
 
