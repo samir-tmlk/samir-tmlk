@@ -61,6 +61,6 @@ I also work as a freelance AI engineer. The client and the code stay private, bu
 
 ### Away from the keyboard
 
-15 years of football (team captain). 10 years of judo. Chess. I speak French, English, Spanish and a little Arabic.
+15 years of football (team captain). 10 years of judo. Chess. I speak French, English, Spanish and Arabic (more specifically Darija 🇲🇦).
 
 <sub>Avatar motion on this page: captured with SAM 3D Body (Meta) and WiLoR from recordings in ASL Citizen (Microsoft Research), for non-commercial research. Avatar: modified Meta Momentum Human Rig (Apache 2.0).</sub>
