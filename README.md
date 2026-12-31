@@ -2,6 +2,8 @@
 
 I study statistics and machine learning at **ENSAE Paris (Institut Polytechnique de Paris)**. I build AI systems, then go looking for the ways they fail.
 
+[**Connect with me on LinkedIn →**](https://www.linkedin.com/in/samir-tamlakoutan)
+
 <p>
   <img src="https://img.shields.io/badge/Python-1f6feb?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-3f60e6?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
